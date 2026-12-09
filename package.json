@@ -1,0 +1,12 @@
+{
+	"name": "wunschliste",
+	"version": "1.1.2",
+	"private": true,
+	"type": "module",
+	"description": "Links sammeln und in Listen sortieren – Web-App plus Browser-Erweiterung",
+	"scripts": {
+		"start": "node server.mjs",
+		"build:extension": "node extension/build.mjs"
+	},
+	"engines": { "node": ">=22.13" }
+}

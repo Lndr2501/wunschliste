@@ -1,0 +1,10 @@
+@font-face { font-family: "Instrument Sans"; src: url("fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+html, body { margin: 0; background: #f7f4ee; }
+@media (prefers-color-scheme: dark) { html, body { background: #161513; } }
+body { width: 360px; }
+#root { padding: 16px; background: var(--bg); }
+.foot { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
+.foot label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.foot input { width: auto; margin: 0; accent-color: var(--accent); }
+.foot button { margin-left: auto; border: 0; background: none; font: inherit; color: var(--muted); cursor: pointer; padding: 0; }
+.foot button:hover { color: var(--text); }

@@ -1,0 +1,11 @@
+node_modules/
+data/
+.env
+*.local.md
+*.local.json
+
+# Gebaute Erweiterung und Pakete
+extension/dist/
+extension/signed/
+public/downloads/*
+!public/downloads/.gitkeep
